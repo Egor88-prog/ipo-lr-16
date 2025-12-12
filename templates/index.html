@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Индексация зарплат</title>
+</head>
+<body>
+    <h1>Калькулятор индексации зарплат</h1>
+    <form action="/process" method="post" enctype="multipart/form-data">
+        <label>Загрузите Excel-файл:</label><br>
+        <input type="file" name="file" required><br><br>
+
+        <label>Введите % индексации:</label><br>
+        <input type="number" step="0.01" name="percent" required><br><br>
+
+        <button type="submit">Рассчитать</button>
+    </form>
+</body>
+</html>
